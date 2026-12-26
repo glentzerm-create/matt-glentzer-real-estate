@@ -1,1 +1,23 @@
-# matt-glentzer-real-estate
+# Matt Glentzer | Real Estate On Demand, LLC
+
+Public website for Matt Glentzer (`#GoWithGlentzer`), a solo real estate agent with RE/MAX Evolve, operating as Real Estate On Demand, LLC in Jay, Randolph, and Delaware counties in East Central Indiana.
+
+## Pages
+
+- `/` Home
+- `/contact` Inquiry form with optional SMS consent
+- `/privacy-policy` Privacy Policy, including A2P 10DLC SMS disclosures
+- `/terms` Terms of Use and SMS Messaging Terms
+
+## Contact form
+
+`POST /api/contact` validates the inquiry, stores it, and returns a confirmation. The form succeeds without a Follow Up Boss API key.
+
+## Local development
+
+```bash
+npm install
+env -u DATABASE_URL npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
