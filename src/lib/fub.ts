@@ -3,7 +3,7 @@ import { splitName, type ContactPayload } from "@/lib/contact";
 const FUB_EVENTS_URL = "https://api.followupboss.com/v1/events";
 
 export async function forwardToFollowUpBoss(payload: ContactPayload): Promise<boolean> {
-  const apiKey = process.env.FUB_API_KEY?.trim() ?? "";
+  const apiKey = process.env.FUB_PERSONAL_API_KEY?.trim() ?? "";
   if (apiKey === "") {
     return false;
   }

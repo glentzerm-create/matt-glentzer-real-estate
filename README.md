@@ -11,7 +11,7 @@ Public website for Matt Glentzer (`#GoWithGlentzer`), a solo real estate agent w
 
 ## Contact form
 
-`POST /api/contact` validates the inquiry, stores it, and returns a confirmation. If `FUB_API_KEY` is set, the inquiry is also forwarded to Follow Up Boss. If the key is not set, the form still succeeds.
+`POST /api/contact` validates the inquiry, stores it, and returns a confirmation. If `FUB_PERSONAL_API_KEY` is set, the inquiry is also forwarded to Follow Up Boss. If the key is not set, the form still succeeds.
 
 ## Local development
 
