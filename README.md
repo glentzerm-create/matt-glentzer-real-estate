@@ -5,7 +5,7 @@ Public website for Matt Glentzer (`#GoWithGlentzer`), a solo real estate agent w
 ## Pages
 
 - `/` Home
-- `/contact` Inquiry form with optional SMS consent
+- `/contact` Inquiry form with optional phone number and SMS disclosure
 - `/privacy-policy` Privacy Policy, including A2P 10DLC SMS disclosures
 - `/terms` Terms of Use and SMS Messaging Terms
 

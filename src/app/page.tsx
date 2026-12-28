@@ -152,7 +152,7 @@ export default function HomePage() {
           <h2 className="font-serif text-3xl sm:text-4xl">Ready to talk about a move?</h2>
           <p className="mt-3 max-w-2xl leading-7 text-[#e6dccb]">
             Send a note through the contact form, call {BUSINESS.phoneDisplay}, or email{" "}
-            {BUSINESS.email}. Texting is optional and only used if you choose to opt in.
+            {BUSINESS.email}. Phone is optional on the contact form.
           </p>
           <Link
             href="/contact"

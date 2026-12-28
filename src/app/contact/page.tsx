@@ -16,8 +16,8 @@ export default function ContactPage() {
         <h1 className="font-serif mt-2 text-4xl text-navy">Talk with Matt Glentzer</h1>
         <p className="mt-4 leading-7 text-ink-soft">
           Use the form to ask about buying, selling, a home valuation, land, or a general
-          question. Phone is optional. Texting consent is optional and is never required to
-          send this form.
+          question. Phone is optional, and you can send this form with or without a phone
+          number.
         </p>
         <div className="mt-8 space-y-4 text-sm leading-6 text-ink-soft">
           <p>

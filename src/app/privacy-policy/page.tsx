@@ -12,7 +12,7 @@ export default function PrivacyPolicyPage() {
     <article className="mx-auto max-w-3xl px-4 py-14 sm:px-6">
       <p className="text-sm font-semibold tracking-[0.18em] text-barn uppercase">Legal</p>
       <h1 className="font-serif mt-2 text-4xl text-navy">Privacy Policy</h1>
-      <p className="mt-3 text-sm text-ink-soft">Last updated: December 25, 2026</p>
+      <p className="mt-3 text-sm text-ink-soft">Last updated: December 28, 2026</p>
 
       <div className="mt-8 space-y-6 leading-7 text-ink-soft">
         <p>
@@ -25,9 +25,9 @@ export default function PrivacyPolicyPage() {
           <h2 className="font-serif text-2xl text-navy">Information we collect</h2>
           <p className="mt-3">
             We collect information you choose to provide, including your full name, email
-            address, optional phone number, inquiry type, message, and whether you opted in to
-            calls, email, and text messages. We may also collect basic technical information
-            such as browser type and pages visited to keep the site working.
+            address, optional phone number, inquiry type, and message. We may also collect
+            basic technical information such as browser type and pages visited to keep the
+            site working.
           </p>
         </section>
 
@@ -36,8 +36,8 @@ export default function PrivacyPolicyPage() {
           <p className="mt-3">
             We use this information to provide real estate services and to respond to inquiries
             about buying, selling, home valuation, land, investment property, and related
-            questions. If you opt in, we may also contact you by phone call, email, or text
-            message about those real estate services.
+            questions. If you provide a phone number, we may also contact you by phone call,
+            email, or text message about those real estate services.
           </p>
         </section>
 
@@ -61,10 +61,10 @@ export default function PrivacyPolicyPage() {
         <section>
           <h2 className="font-serif text-2xl text-navy">SMS messaging</h2>
           <p className="mt-3">
-            If you opt in on our contact form, {BUSINESS.entity} may send text messages about
-            real estate services, including replies to your inquiry, appointment coordination,
-            and related follow-up. Message frequency may vary. Message and data rates may
-            apply.
+            If you provide a phone number on our contact form, {BUSINESS.entity} may send text
+            messages about real estate services, including replies to your inquiry, appointment
+            coordination, and related follow-up. Message frequency may vary. Message and data
+            rates may apply.
           </p>
           <p className="mt-3">
             You can cancel SMS messages at any time by replying STOP. After you send STOP, we
@@ -77,6 +77,43 @@ export default function PrivacyPolicyPage() {
             Carriers are not liable for delayed or undelivered messages. If you have questions
             about your text or data plan, contact your wireless provider.
           </p>
+        </section>
+
+        <section>
+          <h2 className="font-serif text-2xl text-navy">Terms and Conditions</h2>
+          <ol className="mt-3 list-decimal space-y-3 pl-5">
+            <li>
+              We use SMS to confirm appointments, send reminders, and notify clients of
+              schedule updates or important changes.
+            </li>
+            <li>
+              You can cancel the SMS service at any time. Just text &quot;STOP&quot;. After you
+              send the SMS message &quot;STOP&quot; to us, we will send you an SMS message to
+              confirm that you have been unsubscribed. After this, you will no longer receive
+              SMS messages from us. If you want to join again, just sign up as you did the
+              first time, and we will start sending SMS messages to you again.
+            </li>
+            <li>
+              If you are experiencing issues with the messaging program you can reply with the
+              keyword “HELP” for more assistance, or you can get help directly at
+              matt@gowithevolve.com.
+            </li>
+            <li>Carriers are not liable for delayed or undelivered messages.</li>
+            <li>
+              As always, message and data rates may apply for any messages sent to you from us
+              and to us from you. Message frequency may vary. If you have any questions about
+              your text plan or data plan, it is best to contact your wireless provider.
+            </li>
+            <li>
+              If you have any questions regarding privacy, please read our privacy policy:{" "}
+              <a
+                href="https://east-central-realty.apps.grok.bot/privacy-policy"
+                className="font-semibold text-barn underline"
+              >
+                https://east-central-realty.apps.grok.bot/privacy-policy
+              </a>
+            </li>
+          </ol>
         </section>
 
         <section>

@@ -39,8 +39,8 @@ export default function TermsPage() {
         <section>
           <h2 className="font-serif text-2xl text-navy">SMS Messaging Terms</h2>
           <p className="mt-3">
-            {BUSINESS.entity} may send SMS messages only if you opt in, for real estate
-            services such as responding to inquiries, confirming appointments, sending
+            {BUSINESS.entity} may send SMS messages if you provide a phone number, for real
+            estate services such as responding to inquiries, confirming appointments, sending
             reminders, and notifying clients of schedule updates or important changes.
           </p>
           <ol className="mt-3 list-decimal space-y-3 pl-5">
